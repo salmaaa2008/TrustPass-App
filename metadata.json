@@ -1,0 +1,6 @@
+{
+  "name": "TrustPass",
+  "description": "Decentralized identity and CV verification platform on Hedera by Veritas Labs (IHEC Sousse). Verify credentials on-chain with AI-powered claim checking, selective disclosure, and career coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
